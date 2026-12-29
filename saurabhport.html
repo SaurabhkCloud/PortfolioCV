@@ -1,0 +1,90 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saurabh | Cloud Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#14254b;--soft:#4b5f83;--blue:#2457c5;--orange:#b85c00;--line:#d3e3f7}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:#fff;color:var(--ink);font:400 16px/1.7 Poppins,system-ui,sans-serif}
+.wrap{max-width:1080px;margin:auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:5;background:#fffffff0;border-bottom:1px solid var(--line)}
+nav div{display:flex;flex-wrap:wrap;gap:20px;padding-block:14px;align-items:center}
+nav b{margin-right:auto;font-size:1.3rem;color:var(--blue)}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.92rem}
+a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.sky{background:linear-gradient(#a9cdfa,#dcefff 65%,#fff);padding:48px 0}
+.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:24px;align-items:center}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:800;line-height:1.1}
+h2{font-size:2rem;text-align:center;margin-bottom:28px;line-height:1.25}h3{font-size:1.08rem;margin-bottom:6px}
+.role{font-size:1.35rem;font-weight:600;color:#8f4700;margin:10px 0}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:22px}
+.btn{font:600 1rem Poppins,sans-serif;padding:12px 24px;border-radius:14px;border:2px solid var(--blue);background:#fff;color:var(--blue);text-decoration:none;cursor:pointer;box-shadow:0 5px 0 #12336f}
+.btn.main{background:var(--blue);color:#fff}
+svg{width:100%;height:auto}
+.float{animation:f 5s ease-in-out infinite}.slow{animation-duration:8s}@keyframes f{50%{translate:0 -10px}}
+.link{stroke:#2457c5;stroke-width:2.5;stroke-dasharray:7 9;animation:d 1.2s linear infinite}@keyframes d{to{stroke-dashoffset:-16}}
+section{padding:64px 0;scroll-margin-top:60px}section:nth-of-type(even){background:#eef6ff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 8px 0 #d3e3f7,0 18px 34px #2b6cb01f;transition:translate .2s}
+.card:hover{translate:0 -6px}.card p{color:var(--soft)}
+.center{max-width:720px;margin:auto;text-align:center;color:var(--soft)}
+.flow{display:flex;flex-direction:column;align-items:center;margin:18px 0}
+.flow span{padding:8px 16px;border-radius:12px;background:#dcecff;box-shadow:4px 4px 0 #8fb8ea;font-weight:600;font-size:.9rem;text-align:center}
+.flow i{width:3px;height:22px;background:#8fb8ea}
+.time{max-width:720px;margin:auto;list-style:none;padding:0 0 0 26px;border-left:3px solid #8fb8ea}
+.time li{margin-bottom:26px}
+footer{background:#14336e;color:#fff;text-align:center;padding:28px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media print{nav,.btns,svg{display:none}section{padding:16px 0}.card{box-shadow:none;break-inside:avoid}}
+#bar{position:fixed;top:0;left:0;height:4px;width:0;background:#e07b00;z-index:9}
+nav a.on{color:var(--blue);border-bottom:3px solid var(--blue)}
+#top{position:fixed;right:18px;bottom:18px;width:48px;height:48px;border-radius:50%;background:var(--blue);color:#fff;display:none;place-items:center;text-decoration:none;font-size:1.4rem}
+@media print{#bar,#top{display:none!important}}
+</style></head><body>
+<nav><div class="wrap"><b>☁ Saurabh</b><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#demo">Live demo</a><a href="#journey">Journey</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a></div></nav>
+<header class="sky"><div class="wrap hero"><div><p>Hello, I’m</p><h1>Saurabh</h1><p class="role">Aspiring Junior Cloud Engineer</p><p>Learning by building on AWS, and looking for my first cloud role.</p>
+<div class="btns"><a class="btn main" href="#contact">Hire me</a><button class="btn" onclick="print()">Save CV as PDF</button></div></div><svg viewBox="0 0 600 450" role="img" aria-label="Illustration of a person at a computer connected to a 3D cloud"><path class="link" d="M300 120 L100 250"/><path class="link" d="M300 120 L300 200"/><path class="link" d="M300 120 L500 250"/><g transform="translate(228,20) scale(1.2)"><g class="float"><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" transform="translate(7,7)" fill="#0f6cb3"/><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" transform="translate(6,6)" fill="#0f6cb3"/><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" transform="translate(5,5)" fill="#0f6cb3"/><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" transform="translate(4,4)" fill="#0f6cb3"/><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" transform="translate(3,3)" fill="#0f6cb3"/><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" transform="translate(2,2)" fill="#0f6cb3"/><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" transform="translate(1,1)" fill="#0f6cb3"/><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" fill="#1e9be9"/></g></g><g transform="translate(40,50) scale(0.8)"><g class="float slow"><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" transform="translate(7,7)" fill="#9fd0f5"/><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" transform="translate(6,6)" fill="#9fd0f5"/><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" transform="translate(5,5)" fill="#9fd0f5"/><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" transform="translate(4,4)" fill="#9fd0f5"/><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" transform="translate(3,3)" fill="#9fd0f5"/><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" transform="translate(2,2)" fill="#9fd0f5"/><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" transform="translate(1,1)" fill="#9fd0f5"/><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" fill="#fff"/></g></g><g transform="translate(430,30) scale(0.9)"><g class="float"><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" transform="translate(7,7)" fill="#9fd0f5"/><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" transform="translate(6,6)" fill="#9fd0f5"/><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" transform="translate(5,5)" fill="#9fd0f5"/><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" transform="translate(4,4)" fill="#9fd0f5"/><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" transform="translate(3,3)" fill="#9fd0f5"/><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" transform="translate(2,2)" fill="#9fd0f5"/><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" transform="translate(1,1)" fill="#9fd0f5"/><path d="M30 82C12 82 4 70 8 58c3-10 12-14 21-13C27 26 43 10 62 14c13 2 21 11 24 22 18-5 35 6 35 23 0 13-10 23-26 23Z" fill="#fff"/></g></g><g transform="translate(60,250)"><rect x="6" y="6" width="70" height="52" rx="12" fill="#1b5fae"/><rect width="70" height="52" rx="12" fill="#3f9be8"/><text x="35" y="32" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">EC2</text></g><g transform="translate(465,250)"><rect x="6" y="6" width="70" height="52" rx="12" fill="#1b5fae"/><rect width="70" height="52" rx="12" fill="#3f9be8"/><text x="35" y="32" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">RDS</text></g><g transform="translate(490,330)"><rect x="6" y="6" width="70" height="52" rx="12" fill="#1b5fae"/><rect width="70" height="52" rx="12" fill="#3f9be8"/><text x="35" y="32" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">S3</text></g><g><ellipse cx="290" cy="425" rx="190" ry="14" fill="#2b6cb022"/>
+<rect x="320" y="270" width="70" height="120" rx="24" fill="#cbd9f5"/>
+<path d="M258 390q2-92 48-102l21 14 21-14q48 10 52 102Z" fill="#3b4cc0"/>
+<rect x="313" y="268" width="28" height="30" fill="#e0a57a"/><circle cx="289" cy="250" r="7" fill="#f0b98d"/><circle cx="365" cy="250" r="7" fill="#f0b98d"/><circle cx="327" cy="245" r="38" fill="#f0b98d"/><path d="M289 240c-6-28 12-44 34-44l8-7 5 8c24 1 36 19 29 43-4-10-7-15-13-19-18 7-40 6-54 0-5 5-8 10-9 19Z" fill="#262345"/>
+<g fill="none" stroke="#262345" stroke-width="3"><circle cx="312" cy="250" r="9"/><circle cx="340" cy="250" r="9"/><path d="M321 250h10"/></g>
+<path d="M302 234h18M334 234h18" stroke="#262345" stroke-width="4" stroke-linecap="round"/><path d="M316 267q10 8 20 0" fill="none" stroke="#a5604a" stroke-width="3" stroke-linecap="round"/>
+<path d="M300 320q-30 55-75 48" fill="none" stroke="#3b4cc0" stroke-width="24" stroke-linecap="round"/>
+<rect x="135" y="270" width="125" height="86" rx="8" fill="#173766"/><path d="M165 330a14 14 0 0 1 2-27 22 22 0 0 1 42-2 15 15 0 0 1 3 29Z" fill="#72e4ff"/><path d="M190 356h16l8 32h-32Z" fill="#8fa9d0"/>
+<rect x="100" y="386" width="360" height="16" rx="8" fill="#7f9fd0"/><path d="M125 402v24M435 402v24" stroke="#7f9fd0" stroke-width="10"/></g></svg></div></header>
+<section id="about"><div class="wrap"><h2>About me</h2><p class="center">Aspiring Junior Cloud Engineer with hands-on project work in AWS. I’m working on deploying a scalable, highly available web application using EC2, Load Balancing and Auto Scaling. I enjoy learning how reliable infrastructure is built, and I’m looking for an entry-level role where I can grow my cloud skills and contribute to a team.</p></div></section>
+<section id="glance"><div class="wrap"><h2>At a glance</h2><div class="grid"><article class="card"><h3>🎯 Looking for</h3><p>A junior cloud engineer role</p></article><article class="card"><h3>📍 Based in</h3><p>Delhi</p></article><article class="card"><h3>🎓 Studying</h3><p>BCA at IGNOU and Cloud Infrastructure and DevOps at DUCAT</p></article><article class="card"><h3>🛠️ Building</h3><p>A highly available web app on AWS</p></article></div></div></section>
+<section id="skills"><div class="wrap"><h2>Cloud skills</h2><div class="grid"><article class="card"><h3>☁️ AWS core services</h3><p>EC2, S3, VPC, IAM, RDS and CloudWatch</p></article><article class="card"><h3>📈 Scaling and availability</h3><p>Auto Scaling, Application and Network Load Balancers, multi-AZ design</p></article><article class="card"><h3>🌐 Networking</h3><p>IP addressing, subnets, DNS, HTTP/HTTPS and security groups</p></article><article class="card"><h3>🐧 Linux and scripting</h3><p>Basic server administration, Bash or Python</p></article><article class="card"><h3>⚙️ DevOps tools</h3><p>Git, Terraform or CloudFormation, Docker, basic CI/CD pipeline</p></article><article class="card"><h3>🔒 Security basics</h3><p>Least-privilege access, MFA and encryption</p></article></div></div></section>
+<section id="projects"><div class="wrap"><h2>Projects</h2><div class="grid">
+<article class="card"><h3>Scalable web app on AWS</h3><p>In progress. EC2 instances behind a load balancer with Auto Scaling across two Availability Zones.</p><div class="flow"><span>Users</span><i></i><span>Load balancer</span><i></i><span>EC2 in two zones, with Auto Scaling</span></div><p><b>Goal:</b> keep the app available as traffic changes.</p></article>
+<article class="card"><h3>Three-tier VPC architecture</h3><p>A VPC with public and private subnets, a web layer, an app layer and an RDS database.</p><div class="flow"><span>Web layer</span><i></i><span>App layer</span><i></i><span>RDS database</span></div><p><b>Goal:</b> separate each layer of the application.</p></article></div></div></section>
+<section id="demo"><div class="wrap"><h2>Try Auto Scaling</h2><div class="center"><p>Move the slider to add visitors. This simulation assumes each server handles 200 visitors, with at least 2 and at most 6 servers.</p><label for="load"><b><span id="n">200</span> visitors</b></label><input id="load" type="range" min="0" max="1200" step="50" value="200" style="width:100%"><div id="servers" aria-live="polite" style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:20px;font-size:2rem"></div></div></div></section>
+<section id="request"><div class="wrap"><h2>How a web request travels</h2><ol class="time"><li><h3>DNS</h3>Turns the website name into an address.</li><li><h3>Load balancer</h3>Receives the request and picks a healthy server.</li><li><h3>Web and app servers</h3>Run the code and prepare the response.</li><li><h3>Database</h3>Stores and returns the data, kept in a private subnet.</li><li><h3>Monitoring</h3>Metrics and alarms show when something needs attention.</li></ol></div></section>
+<section id="concepts"><div class="wrap"><h2>Ideas behind good cloud design</h2><div class="grid"><article class="card"><h3>High availability</h3><p>Run in more than one Availability Zone so one failure does not stop the app.</p></article><article class="card"><h3>Scalability</h3><p>Add servers when demand rises and remove them when it falls.</p></article><article class="card"><h3>Least privilege</h3><p>Give each user and service only the access it needs.</p></article><article class="card"><h3>Infrastructure as code</h3><p>Describe infrastructure in files so it can be reviewed and repeated.</p></article></div></div></section>
+<section id="journey"><div class="wrap"><h2>My learning journey</h2><ul class="time">
+<li><h3>2024 to 2027 (expected)</h3>Bachelor of Computer Applications, IGNOU</li>
+<li><h3>May 2026 to May 2027</h3>Cloud Infrastructure and DevOps course, DUCAT, Faridabad</li>
+<li><h3>December 2026</h3>LLM for Young Developers, foundational course</li></ul></div></section>
+<section id="certificates"><div class="wrap"><h2>Certificates</h2><div class="grid"><article class="card"><h3>🏅 AI Skills Passport</h3><p>EY and Microsoft, certificate of completion</p></article><article class="card"><h3>🏅 LLM for Young Developers</h3><p>Certificate of participation, December 2026. AICTE, IndiaAI, Meta and nasscom FutureSkills Prime</p></article></div></div></section>
+<section id="contact"><div class="wrap center"><h2>Let’s connect</h2><p>Based in Delhi. Open to junior cloud engineer roles.</p>
+<div class="btns" style="justify-content:center"><a class="btn main" href="mailto:saurabhsingh63102@gmail.com">Email me</a><a class="btn" href="https://github.com/SaurabhkCloud">GitHub</a><a class="btn" href="https://www.linkedin.com/in/saurabh-kadam-a51380369">LinkedIn</a><a class="btn" href="tel:+918377039088">+91 83770 39088</a></div></div></section>
+<footer>Saurabh, cloud portfolio</footer><div id="bar"></div><a id="top" href="#" aria-label="Back to top">↑</a>
+<script>
+const links=[...document.querySelectorAll('nav a')],top_=document.getElementById('top');
+function update(){
+  const h=document.documentElement;
+  document.getElementById('bar').style.width=h.scrollTop/(h.scrollHeight-h.clientHeight)*100+'%';
+  top_.style.display=h.scrollTop>500?'grid':'none';
+  let cur;document.querySelectorAll('section').forEach(x=>{if(x.getBoundingClientRect().top<200)cur=x.id});
+  links.forEach(a=>a.classList.toggle('on',a.hash==='#'+cur));
+}
+addEventListener('scroll',update,{passive:true});update();
+</script>
+<script>
+const load=document.getElementById('load');
+function scale(){const v=+load.value,c=Math.min(6,Math.max(2,Math.ceil(v/200)));
+document.getElementById('n').textContent=v;
+document.getElementById('servers').innerHTML=Array.from({length:c},(_,i)=>`<span class="card">🖥️<br><small style="font-size:.8rem">Server ${i+1}</small></span>`).join('')}
+load.oninput=scale;scale();
+</script>
+</body></html>
